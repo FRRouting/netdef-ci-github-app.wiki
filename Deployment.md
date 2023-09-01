@@ -16,3 +16,4 @@ You only need to set the user and the directory where the code was installed.
 
 # Update
 
+You just run git pull or rsync to update the code
