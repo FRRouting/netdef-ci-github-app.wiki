@@ -11,3 +11,8 @@ In this section, we will carry out the first configuration of the system.
 In the /deployment directory, we have a github_server.service file you need to install it on the server in the /lib/systemd/system directory.
 
 And run the commands for systemctl to activate the service.
+
+You only need to set the user and the directory where the code was installed.
+
+# Update
+
